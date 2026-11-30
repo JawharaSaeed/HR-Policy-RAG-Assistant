@@ -1,0 +1,143 @@
+
+[
+  {
+    "id": 1,
+    "question": "How many annual leave days do employees receive after one year?",
+    "should_abstain": false,
+    "section_terms": ["Annual Leave"],
+    "fact_groups": [["30 days", "thirty days"], ["paid annual leave"]]
+  },
+  {
+    "id": 2,
+    "question": "How many unused annual leave days can employees carry over?",
+    "should_abstain": false,
+    "section_terms": ["Annual Leave"],
+    "fact_groups": [["10", "ten"], ["carry over", "carry-over"]]
+  },
+  {
+    "id": 3,
+    "question": "When must carried-over annual leave be used?",
+    "should_abstain": false,
+    "section_terms": ["Annual Leave"],
+    "fact_groups": [["before the end of March", "end of March"]]
+  },
+  {
+    "id": 4,
+    "question": "Under what circumstances can employees take sick leave?",
+    "should_abstain": false,
+    "section_terms": ["Sick Leave"],
+    "fact_groups": [["unable to work", "unable to work due to illness"], ["illness"]]
+  },
+  {
+    "id": 5,
+    "question": "Is a medical certificate required for sick leave?",
+    "should_abstain": false,
+    "section_terms": ["Sick Leave"],
+    "fact_groups": [["may be required"], ["medical certificate"]]
+  },
+  {
+    "id": 6,
+    "question": "Who is covered by the company's medical insurance?",
+    "should_abstain": false,
+    "section_terms": ["Medical Insurance"],
+    "fact_groups": [["employees"], ["eligible family members"]]
+  },
+  {
+    "id": 7,
+    "question": "What determines the medical insurance coverage details?",
+    "should_abstain": false,
+    "section_terms": ["Medical Insurance"],
+    "fact_groups": [["insurance plan"], ["selected by the company", "company"]]
+  },
+  {
+    "id": 8,
+    "question": "What are the standard working hours?",
+    "should_abstain": false,
+    "section_terms": ["Working Hours"],
+    "fact_groups": [["8:00 AM"], ["4:00 PM"]]
+  },
+  {
+    "id": 9,
+    "question": "Which days are the standard working days?",
+    "should_abstain": false,
+    "section_terms": ["Working Hours"],
+    "fact_groups": [["Sunday"], ["Thursday"]]
+  },
+  {
+    "id": 10,
+    "question": "How many days per week can eligible employees work remotely?",
+    "should_abstain": false,
+    "section_terms": ["Remote Work"],
+    "fact_groups": [["two days", "2 days"], ["per week"]]
+  },
+  {
+    "id": 11,
+    "question": "Does remote work require manager approval?",
+    "should_abstain": false,
+    "section_terms": ["Remote Work"],
+    "fact_groups": [["manager approval", "approval"]]
+  },
+  {
+    "id": 12,
+    "question": "What factors may affect remote work arrangements?",
+    "should_abstain": false,
+    "section_terms": ["Remote Work"],
+    "fact_groups": [["role requirements"], ["business needs"]]
+  },
+  {
+    "id": 13,
+    "question": "How long is the probation period?",
+    "should_abstain": false,
+    "section_terms": ["Probation"],
+    "fact_groups": [["90-day", "90 day", "90 days", "ninety days"]]
+  },
+  {
+    "id": 14,
+    "question": "What may be reviewed during probation?",
+    "should_abstain": false,
+    "section_terms": ["Probation"],
+    "fact_groups": [["performance"], ["role suitability"]]
+  },
+  {
+    "id": 15,
+    "question": "What types of training may employees be nominated for?",
+    "should_abstain": false,
+    "section_terms": ["Training and Development"],
+    "fact_groups": [["internal"], ["external"], ["training"]]
+  },
+  {
+    "id": 16,
+    "question": "What factors determine employee nomination for training?",
+    "should_abstain": false,
+    "section_terms": ["Training and Development"],
+    "fact_groups": [["business needs"], ["manager recommendations"], ["available budget"]]
+  },
+  {
+    "id": 17,
+    "question": "Does the company provide maternity leave?",
+    "should_abstain": true,
+    "section_terms": [],
+    "fact_groups": []
+  },
+  {
+    "id": 18,
+    "question": "What is the company's annual bonus amount?",
+    "should_abstain": true,
+    "section_terms": [],
+    "fact_groups": []
+  },
+  {
+    "id": 19,
+    "question": "Does the policy specify dental insurance coverage?",
+    "should_abstain": true,
+    "section_terms": [],
+    "fact_groups": []
+  },
+  {
+    "id": 20,
+    "question": "Can an eligible employee work remotely three days per week?",
+    "should_abstain": false,
+    "section_terms": ["Remote Work"],
+    "fact_groups": [["two days", "2 days"], ["per week"]]
+  }
+]
