@@ -1,0 +1,37 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+.streamlit/secrets.toml
+*secret*
+*credentials*
+*.pem
+*.key
+*.p12
+
+# Chroma databases and caches
+.chroma_db/
+.evaluation_chroma_db/
+.cache/
+
+# Evaluation output
+evaluation_results.csv
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
