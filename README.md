@@ -100,7 +100,7 @@ Local virtual environments, ChromaDB data, and generated evaluation reports are 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/JawharaSaeed/HR-Policy-RAG-Assistant.git
 cd HR-Policy-RAG-Assistant
 ```
 
