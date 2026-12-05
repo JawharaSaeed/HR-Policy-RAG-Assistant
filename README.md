@@ -165,8 +165,3 @@ The first run downloads the pretrained embedding model and may take a few minute
 - Improve retrieval and ranking for complex or negatively phrased questions.
 - Support multiple document uploads and document collections.
 - Enhance source highlighting and answer traceability.
-
----
-
-**Author:** Jawhara Alghamdi  
-**Project Type:** AI / NLP / Retrieval-Augmented Generation (RAG)
